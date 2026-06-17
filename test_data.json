@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "url": "https://www.baidu.com",
+    "description": "百度首页 UI 自动化测试数据",
+    "browser": "Chrome",
+    "page_title": "百度一下，你就知道"
+  },
+  "test_cases": [
+    {
+      "test_id": "TC-PAGE-001",
+      "category": "页面基础",
+      "description": "校验页面标题",
+      "action": "check_title",
+      "expected": "百度一下，你就知道",
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-PAGE-002",
+      "category": "页面基础",
+      "description": "校验百度 logo 存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "result_logo"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-001",
+      "category": "导航栏",
+      "description": "校验「新闻」链接存在且文本正确",
+      "action": "check_link_text",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '新闻')]"
+      },
+      "expected": "新闻",
+      "expected_href": "http://news.baidu.com/",
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-002",
+      "category": "导航栏",
+      "description": "校验「hao123」链接存在且文本正确",
+      "action": "check_link_text",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., 'hao123')]"
+      },
+      "expected": "hao123",
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-003",
+      "category": "导航栏",
+      "description": "校验「地图」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '地图')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-004",
+      "category": "导航栏",
+      "description": "校验「贴吧」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '贴吧')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-005",
+      "category": "导航栏",
+      "description": "校验「视频」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '视频')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-006",
+      "category": "导航栏",
+      "description": "校验「图片」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '图片')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-007",
+      "category": "导航栏",
+      "description": "校验「网盘」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '网盘')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-008",
+      "category": "导航栏",
+      "description": "校验「文库」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '文库')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-009",
+      "category": "导航栏",
+      "description": "校验「文心」链接 (id=csaitab) 存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "csaitab"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-010",
+      "category": "导航栏",
+      "description": "校验「搭子DuMate」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '搭子DuMate')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-NAV-011",
+      "category": "导航栏",
+      "description": "校验「更多」链接存在 (name=tj_briicon)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "name",
+        "value": "tj_briicon"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-TOP-001",
+      "category": "顶部操作栏",
+      "description": "校验「设置」按钮存在 (id=s-usersetting-top)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "s-usersetting-top"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-TOP-002",
+      "category": "顶部操作栏",
+      "description": "校验「设置」文本正确",
+      "action": "check_text",
+      "locator": {
+        "by": "id",
+        "value": "s-usersetting-top"
+      },
+      "expected": "设置",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-TOP-003",
+      "category": "顶部操作栏",
+      "description": "校验「登录」按钮存在 (id=s-top-loginbtn)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "s-top-loginbtn"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-TOP-004",
+      "category": "顶部操作栏",
+      "description": "校验「登录」文本正确",
+      "action": "check_text",
+      "locator": {
+        "by": "id",
+        "value": "s-top-loginbtn"
+      },
+      "expected": "登录",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-SEARCH-001",
+      "category": "搜索区域",
+      "description": "校验文心搜索输入框存在 (id=chat-textarea)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "chat-textarea"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-SEARCH-002",
+      "category": "搜索区域",
+      "description": "校验搜索输入框 placeholder 不为空",
+      "action": "check_attribute_not_empty",
+      "locator": {
+        "by": "id",
+        "value": "chat-textarea"
+      },
+      "attribute": "placeholder",
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-SEARCH-003",
+      "category": "搜索区域",
+      "description": "校验「百度一下」搜索按钮存在 (id=chat-submit-button)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "chat-submit-button"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-SEARCH-004",
+      "category": "搜索区域",
+      "description": "校验「百度一下」按钮文本",
+      "action": "check_text",
+      "locator": {
+        "by": "id",
+        "value": "chat-submit-button"
+      },
+      "expected": "百度一下",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-SEARCH-005",
+      "category": "搜索区域",
+      "description": "校验搜索区域存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//div[contains(@class, 's_form') or contains(@class, 'chat')]"
+      },
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-SEARCH-006",
+      "category": "搜索区域",
+      "description": "输入搜索关键词并校验输入框内容",
+      "action": "input_and_verify",
+      "locator": {
+        "by": "id",
+        "value": "chat-textarea"
+      },
+      "test_data": {
+        "input_text": "Selenium 自动化测试"
+      },
+      "expected": "Selenium 自动化测试",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-SEARCH-007",
+      "category": "搜索区域",
+      "description": "清空搜索输入框",
+      "action": "clear_and_verify",
+      "locator": {
+        "by": "id",
+        "value": "chat-textarea"
+      },
+      "expected": "",
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-HOT-001",
+      "category": "热搜区域",
+      "description": "校验热搜标题链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'hot-title')]"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-HOT-002",
+      "category": "热搜区域",
+      "description": "校验「换一换」刷新按钮存在 (id=hotsearch-refresh-btn)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "id",
+        "value": "hotsearch-refresh-btn"
+      },
+      "expected": true,
+      "priority": "P0"
+    },
+    {
+      "test_id": "TC-HOT-003",
+      "category": "热搜区域",
+      "description": "校验「换一换」按钮文本",
+      "action": "check_text",
+      "locator": {
+        "by": "xpath",
+        "value": "//span[contains(@class, 'hot-refresh-text')]"
+      },
+      "expected": "换一换",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-HOT-004",
+      "category": "热搜区域",
+      "description": "校验热搜列表中至少有一条",
+      "action": "check_count_at_least",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'title-content') and not(contains(@class, 'hot-title'))]"
+      },
+      "expected": 1,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-HOT-005",
+      "category": "热搜区域",
+      "description": "校验点击「换一换」能刷新热搜 (热搜内容变化)",
+      "action": "click_and_check_refresh",
+      "locator": {
+        "by": "id",
+        "value": "hotsearch-refresh-btn"
+      },
+      "wait_locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'title-content')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-001",
+      "category": "页脚",
+      "description": "校验「关于百度」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@href, 'home.baidu.com')]"
+      },
+      "expected": true,
+      "expected_href": "https://home.baidu.com/",
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-FOOTER-002",
+      "category": "页脚",
+      "description": "校验「About Baidu」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@href, 'ir.baidu.com')]"
+      },
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-FOOTER-003",
+      "category": "页脚",
+      "description": "校验「使用百度前必读」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@href, 'baidu.com/duty')]"
+      },
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-FOOTER-004",
+      "category": "页脚",
+      "description": "校验「帮助中心」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@href, 'help.baidu.com')]"
+      },
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-FOOTER-005",
+      "category": "页脚",
+      "description": "校验「企业推广」链接存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@href, 'e.baidu.com')]"
+      },
+      "expected": true,
+      "priority": "P1"
+    },
+    {
+      "test_id": "TC-FOOTER-006",
+      "category": "页脚",
+      "description": "校验 ICP 备案号存在 (京ICP证030173号)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(text(), '京ICP证030173号')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-007",
+      "category": "页脚",
+      "description": "校验公安备案号存在 (京公网安备11000002000001号)",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(text(), '京公网安备')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-008",
+      "category": "页脚",
+      "description": "校验互联网新闻信息服务许可证存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//*[contains(text(), '互联网新闻信息服务许可证')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-009",
+      "category": "页脚",
+      "description": "校验网络文化经营许可证存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//*[contains(text(), '网络文化经营许可证')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-010",
+      "category": "页脚",
+      "description": "校验视听节目许可证存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//*[contains(text(), '信息网络传播视听节目许可证')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-FOOTER-011",
+      "category": "页脚",
+      "description": "校验互联网宗教信息服务许可证存在",
+      "action": "check_element_exists",
+      "locator": {
+        "by": "xpath",
+        "value": "//*[contains(text(), '互联网宗教信息服务许可证')]"
+      },
+      "expected": true,
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-SEARCH-008",
+      "category": "搜索功能",
+      "description": "在搜索框输入关键词并校验输入内容",
+      "action": "input_and_verify",
+      "test_data": {
+        "input_text": "百度搜索测试"
+      },
+      "locator": {
+        "by": "id",
+        "value": "chat-textarea"
+      },
+      "expected": "百度搜索测试",
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-NAV-012",
+      "category": "导航栏链接跳转",
+      "description": "点击「新闻」链接校验跳转到 news.baidu.com",
+      "action": "check_link_href",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '新闻')]"
+      },
+      "expected": "news.baidu.com",
+      "priority": "P2"
+    },
+    {
+      "test_id": "TC-NAV-013",
+      "category": "导航栏链接跳转",
+      "description": "点击「地图」链接校验跳转到 map.baidu.com",
+      "action": "check_link_href",
+      "locator": {
+        "by": "xpath",
+        "value": "//a[contains(@class, 'mnav') and contains(., '地图')]"
+      },
+      "expected": "map.baidu.com",
+      "priority": "P2"
+    }
+  ]
+}
